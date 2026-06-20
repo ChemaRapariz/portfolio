@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Node/npm
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Large/video test artifacts (ignore temporary video folders, not curated assets)
+tmp_videos/
+large-videos/
+
+# Editor swap files
+*~
+*.swp
